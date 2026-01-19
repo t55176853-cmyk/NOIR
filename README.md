@@ -79,9 +79,9 @@ pip install -r requirements.txt
 ## 📊 Datasets
 
 ### Download Links
-- **NACA Airfoil**: [Download](https://drive.google.com/drive/folders/PLACEHOLDER)
-- **Darcy Flow**: [Download](https://drive.google.com/drive/folders/PLACEHOLDER) 
-- **Burgers Equation**: [Download](https://drive.google.com/drive/folders/PLACEHOLDER)
+- **NACA Airfoil**: [Download](https://csciitd-my.sharepoint.com/personal/aiz228171_iitd_ac_in/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Faiz228171%5Fiitd%5Fac%5Fin%2FDocuments%2Fdata%5Fsp2gno%2Fnaca&ga=1)
+- **Darcy Flow**: [Download](https://csciitd-my.sharepoint.com/personal/aiz228171_iitd_ac_in/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Faiz228171%5Fiitd%5Fac%5Fin%2FDocuments%2Fdata%5Fsp2gno%2Fdarcy%2FDarcy%5F421&ga=1) 
+- **Burgers Equation**: [Download](https://drive.google.com/drive/folders/1zaFl5s1E0rnmVThcwItzsL7rRnOrFQ8_?usp=sharing)
 
 ### Dataset Preparation
 1. Download the datasets from the links above
@@ -180,4 +180,19 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 🙏 Acknowledgments
 
 - Thanks to the authors of DeepONet, FNO, and NOMAD for their foundational work
-- Datasets provided by [respective sources]
+- Darcy and Airfoil Datasets provided by
+```cite
+@article{SARKAR2025117659,
+title = {Spatio-spectral graph neural operator for solving computational mechanics problems on irregular domain and unstructured grid},
+journal = {Computer Methods in Applied Mechanics and Engineering},
+volume = {435},
+pages = {117659},
+year = {2025},
+issn = {0045-7825},
+doi = {https://doi.org/10.1016/j.cma.2024.117659},
+url = {https://www.sciencedirect.com/science/article/pii/S0045782524009137},
+author = {Subhankar Sarkar and Souvik Chakraborty},
+keywords = {Operator learning, Graph neural network, Spectral graph neural network, Neural operator, Computational mechanics},
+abstract = {Scientific machine learning has seen significant progress with the emergence of operator learning. However, existing methods encounter difficulties when applied to problems on unstructured grids and irregular domains. Spatial graph neural networks utilize local convolution in a neighborhood to potentially address these challenges, yet they often suffer from issues such as over-smoothing and over-squashing in deep architectures. Conversely, spectral graph neural networks leverage global convolution to capture extensive features and long-range dependencies in domain graphs, albeit at a high computational cost due to Eigenvalue decomposition. In this paper, we introduce a novel approach, referred to as Spatio-Spectral Graph Neural Operator (Sp2GNO) that integrates spatial and spectral GNNs effectively. This framework mitigates the limitations of individual methods and enables the learning of solution operators across arbitrary geometries, thus catering to a wide range of real-world problems. Sp2GNO demonstrates exceptional performance in solving both time-dependent and time-independent partial differential equations on regular and irregular domains. Our approach is validated through comprehensive benchmarks and practical applications drawn from computational mechanics and scientific computing literature.}
+}
+```
